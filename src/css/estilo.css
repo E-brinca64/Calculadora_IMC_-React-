@@ -1,0 +1,49 @@
+body{
+    background-color: black;
+}
+.container{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+.box{
+    background-color: #515A47;
+    padding: 4% 4% 2% 4%;
+    border-radius: 25px;
+    
+}
+.altura-peso{
+    display: flex;
+    flex-direction: column;
+}
+#altura{
+    padding: 10px;
+    border-radius: 10px;
+    border-color: #7a4419;
+    background-color: #d7be82;
+    color: #000;
+
+}
+#peso{
+    padding: 10px;
+    border-radius: 10px;
+    border-color: #7a4419;
+    background-color: #d7be82;
+    color: #000;
+}
+.mini-texto{
+    font-size: small;
+    color: #D7BE82;
+}
+.botao{
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #755C1B;
+    border-color: #400406;
+    border-radius: 10px;
+    color: #eddeba;
+    margin: 10% 0;
+}

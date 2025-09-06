@@ -30,27 +30,29 @@ function App() {
     <div className="container">
       <div className="box">
         <Header/>
+        
         <form>
-          <div>
-            <label htmlFor="altura"><span>(exemplo:1.80)</span></label>
+          <div className="altura-peso"> 
             <input type="number" 
             id="altura" 
             placeholder="Digite sua altura" 
             value={altura} 
             onChange={(e)=>setAltura(parseFloat(e.target.value))} 
             />
+            <label htmlFor="altura" className="mini-texto"><span >(exemplo: 1.80m)</span></label>
           </div>
 
-          <div>
-            <label htmlFor="peso"><span>(exemplo:60)</span></label>
+          <div className="altura-peso">
+            
             <input type="number" 
             id="peso" 
             placeholder="Digite seu peso" 
             value={peso} 
             onChange={(e)=>setPeso(parseFloat(e.target.value))} 
             />
+            <label htmlFor="peso" className="mini-texto"><span>(exemplo: 60kg)</span></label>
           </div>
-          <button onClick={calcularImc}>Calcular</button>
+          <button onClick={calcularImc} className="botao">Calcular</button>
         </form>
       </div>
       {mostrarResultado &&(
