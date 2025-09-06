@@ -13,7 +13,7 @@ body{
     background-color: #515A47;
     padding: 4% 4% 2% 4%;
     border-radius: 25px;
-    
+    box-shadow: 0 0 40px rgb(255, 255, 255);
 }
 .altura-peso{
     display: flex;
@@ -46,4 +46,5 @@ body{
     border-radius: 10px;
     color: #eddeba;
     margin: 10% 0;
+    font-weight: 600;
 }
